@@ -8,6 +8,12 @@ This protocol is used on Gigabit Passive Optical Network (GPON) between Optical 
 
 This is management protocol used to configure services (like Ethernet, Video overlay, Tx/RX control) on the ONT.
 
+## Supported Managed Entities
+
+This fork merges in support for a number of additional standard ITU-T G.988 Managed Entities (MEs) on top of the original dissector — including VoIP/SIP (VoIP config data, VoIP media profile, VoIP voice CTP, SIP agent/user data, RTP profile data), Voice service profile, Authentication security method, Network dial plan table, File transfer controller, and corrections/extensions to several existing MEs (Cardholder, Software Image, ONT-G, ONT2-G, UNI-G, Priority queue-G, IPv6 host config data, and others). Vendor-proprietary MEs (e.g. Calix, and other unlabeled vendor-specific extensions) were deliberately left out so this dissector stays vendor-neutral.
+
+See [DECODED_MANAGED_ENTITIES.MD](DECODED_MANAGED_ENTITIES.MD) for the full, auto-generated list of every ME class this dissector currently decodes.
+
 ## Pre-requirements
 
 The dissector is working with **Wireshark version 1.4.3** (or newer version). The Lua version should be at least **Lua 5.1**.
